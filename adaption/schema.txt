@@ -1,0 +1,1 @@
+Output only a JSON object with exactly these keys: status (one listed label), affected_record (IR identifier), evidence_references (nonempty array of decisive document IDs), rationale (one factual sentence), follow_up (short advisory action). Never add markdown, prose outside JSON or external facts. Preserve all supplied identifiers, units, measurements and dates. No web search.

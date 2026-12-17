@@ -1,0 +1,12 @@
+Develop a compact specialized model that accurately
+determines whether historical engineering inspection
+evidence still satisfies revised requirements.
+
+Improve classification accuracy, counterfactual consistency,
+evidence grounding, and structured output reliability.
+
+Reduce both missed insufficient-evidence cases and unnecessary
+flagging of unaffected inspection records.
+
+Identify incomplete and conflicting evidence without
+inventing unsupported facts.

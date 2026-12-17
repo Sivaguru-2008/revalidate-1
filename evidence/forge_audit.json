@@ -1,0 +1,558 @@
+{
+  "export_sha256": "d6d235664f7bbfed8cfe2c3d5603c30255c42454143d78ba406eae59d0e68284",
+  "sft_sha256": "3f7edf4e3ddbf3b373ad6336cae21184f1522574c633045f272ea624257784f4",
+  "stats": {
+    "forge": 20,
+    "forge_strict": 12,
+    "forge_fenced": 8,
+    "forge_label_agreement_including_fenced": 16,
+    "forge_strict_correct": 10,
+    "forge_strict_correct_exact_refs": 3,
+    "expand": 20,
+    "expand_strict": 11,
+    "expand_fenced": 9,
+    "reconciled_sft_rows": 1430
+  },
+  "rows": [
+    {
+      "index": 0,
+      "source": "forge",
+      "strict": true,
+      "fenced": false,
+      "diagnostic_status": "CONFLICT_REQUIRES_REVIEW",
+      "checklist": [
+        18,
+        21
+      ],
+      "page": 2,
+      "record": "IR-87843",
+      "gold": "CONFLICT_REQUIRES_REVIEW",
+      "agrees": true,
+      "prompt_sha256": "08ea2be9c33ab294dd853e6a0b4165112fdf92fb40d21d3c7d65ecdcd9b1d0a0"
+    },
+    {
+      "index": 1,
+      "source": "expand",
+      "strict": false,
+      "fenced": true,
+      "diagnostic_status": "EVIDENCE_INSUFFICIENT",
+      "checklist": [
+        18,
+        26
+      ]
+    },
+    {
+      "index": 2,
+      "source": "forge",
+      "strict": true,
+      "fenced": false,
+      "diagnostic_status": "ADDITIONAL_EVIDENCE_REQUIRED",
+      "checklist": [
+        31,
+        31
+      ],
+      "page": 8,
+      "record": "IR-74699",
+      "gold": "ADDITIONAL_EVIDENCE_REQUIRED",
+      "agrees": true,
+      "prompt_sha256": "aebac2222ccc5bc143c37b01cb634f2f5c2510b221578bef61a7b7cf8e9adb2a"
+    },
+    {
+      "index": 3,
+      "source": "forge",
+      "strict": false,
+      "fenced": true,
+      "diagnostic_status": "OUT_OF_SCOPE",
+      "checklist": [
+        27,
+        27
+      ],
+      "page": 3,
+      "record": "IR-70034",
+      "gold": "OUT_OF_SCOPE",
+      "agrees": true,
+      "prompt_sha256": "48ca29bfdc2e32aba14dd92a340ae8e19af2dbc34026bc6316aad3e435abf721"
+    },
+    {
+      "index": 4,
+      "source": "expand",
+      "strict": true,
+      "fenced": false,
+      "diagnostic_status": "EVIDENCE_INSUFFICIENT",
+      "checklist": [
+        17,
+        23
+      ]
+    },
+    {
+      "index": 5,
+      "source": "forge",
+      "strict": true,
+      "fenced": false,
+      "diagnostic_status": "OUT_OF_SCOPE",
+      "checklist": [
+        24,
+        24
+      ],
+      "page": 18,
+      "record": "IR-76024",
+      "gold": "OUT_OF_SCOPE",
+      "agrees": true,
+      "prompt_sha256": "2dcf8f70a13a1f08e459a31e588c99cdee1e9474f180b509b73a0436398950f7"
+    },
+    {
+      "index": 6,
+      "source": "forge",
+      "strict": true,
+      "fenced": false,
+      "diagnostic_status": "EVIDENCE_INSUFFICIENT",
+      "checklist": [
+        27,
+        28
+      ],
+      "page": 6,
+      "record": "IR-71361",
+      "gold": "ADDITIONAL_EVIDENCE_REQUIRED",
+      "agrees": false,
+      "prompt_sha256": "0d5a9c8966106f51669ff10edd48afa6c0d42d6e1e442cf9c63d5437f54da902"
+    },
+    {
+      "index": 7,
+      "source": "forge",
+      "strict": true,
+      "fenced": false,
+      "diagnostic_status": "CONFLICT_REQUIRES_REVIEW",
+      "checklist": [
+        26,
+        27
+      ],
+      "page": 17,
+      "record": "IR-71361",
+      "gold": "CONFLICT_REQUIRES_REVIEW",
+      "agrees": true,
+      "prompt_sha256": "cc18809927c5e8f13038bae148e16a4bd9805e31182730893077cf2dedcd171d"
+    },
+    {
+      "index": 8,
+      "source": "forge",
+      "strict": true,
+      "fenced": false,
+      "diagnostic_status": "EVIDENCE_INSUFFICIENT",
+      "checklist": [
+        28,
+        29
+      ],
+      "page": 16,
+      "record": "IR-87586",
+      "gold": "EVIDENCE_INSUFFICIENT",
+      "agrees": true,
+      "prompt_sha256": "3fbb3660d049dd9eebff41325c47bc1155c251dc2a2e032fad85fa0181befe7d"
+    },
+    {
+      "index": 9,
+      "source": "expand",
+      "strict": true,
+      "fenced": false,
+      "diagnostic_status": "EVIDENCE_INSUFFICIENT",
+      "checklist": [
+        18,
+        22
+      ]
+    },
+    {
+      "index": 10,
+      "source": "expand",
+      "strict": false,
+      "fenced": true,
+      "diagnostic_status": "ADDITIONAL_EVIDENCE_REQUIRED",
+      "checklist": [
+        29,
+        29
+      ]
+    },
+    {
+      "index": 11,
+      "source": "expand",
+      "strict": true,
+      "fenced": false,
+      "diagnostic_status": "ADDITIONAL_EVIDENCE_REQUIRED",
+      "checklist": [
+        26,
+        27
+      ]
+    },
+    {
+      "index": 12,
+      "source": "forge",
+      "strict": true,
+      "fenced": false,
+      "diagnostic_status": "CONFLICT_REQUIRES_REVIEW",
+      "checklist": [
+        29,
+        29
+      ],
+      "page": 13,
+      "record": "IR-88318",
+      "gold": "CONFLICT_REQUIRES_REVIEW",
+      "agrees": true,
+      "prompt_sha256": "247662a34b453845271e5135d65487b5e966e7e731a7319bef0aca2badc77f68"
+    },
+    {
+      "index": 13,
+      "source": "expand",
+      "strict": false,
+      "fenced": true,
+      "diagnostic_status": "EVIDENCE_INSUFFICIENT",
+      "checklist": [
+        22,
+        25
+      ]
+    },
+    {
+      "index": 14,
+      "source": "expand",
+      "strict": false,
+      "fenced": true,
+      "diagnostic_status": "CONFLICT_REQUIRES_REVIEW",
+      "checklist": [
+        29,
+        29
+      ]
+    },
+    {
+      "index": 15,
+      "source": "expand",
+      "strict": false,
+      "fenced": true,
+      "diagnostic_status": "ADDITIONAL_EVIDENCE_REQUIRED",
+      "checklist": [
+        17,
+        22
+      ]
+    },
+    {
+      "index": 16,
+      "source": "forge",
+      "strict": true,
+      "fenced": false,
+      "diagnostic_status": "CONFLICT_REQUIRES_REVIEW",
+      "checklist": [
+        27,
+        27
+      ],
+      "page": 12,
+      "record": "IR-88318",
+      "gold": "CONFLICT_REQUIRES_REVIEW",
+      "agrees": true,
+      "prompt_sha256": "75399f12a5242feb9f018f46f1acf5657bc69ea74fd7bca271394f3256735289"
+    },
+    {
+      "index": 17,
+      "source": "expand",
+      "strict": true,
+      "fenced": false,
+      "diagnostic_status": "EVIDENCE_SUFFICIENT",
+      "checklist": [
+        22,
+        23
+      ]
+    },
+    {
+      "index": 18,
+      "source": "forge",
+      "strict": true,
+      "fenced": false,
+      "diagnostic_status": "OUT_OF_SCOPE",
+      "checklist": [
+        21,
+        23
+      ],
+      "page": 7,
+      "record": "IR-76024",
+      "gold": "OUT_OF_SCOPE",
+      "agrees": true,
+      "prompt_sha256": "b5372fcdfe0cee45393741c8f298b25c4ad745ef09cf61a01fe5b3a3d4defd54"
+    },
+    {
+      "index": 19,
+      "source": "expand",
+      "strict": true,
+      "fenced": false,
+      "diagnostic_status": "ADDITIONAL_EVIDENCE_REQUIRED",
+      "checklist": [
+        29,
+        31
+      ]
+    },
+    {
+      "index": 20,
+      "source": "forge",
+      "strict": true,
+      "fenced": false,
+      "diagnostic_status": "CONFLICT_REQUIRES_REVIEW",
+      "checklist": [
+        26,
+        27
+      ],
+      "page": 19,
+      "record": "IR-87843",
+      "gold": "EVIDENCE_SUFFICIENT",
+      "agrees": false,
+      "prompt_sha256": "bfbcc405f84d8c1330cf1e0d1b8122a1c8b398a89e2a858fbb295f2dd6497871"
+    },
+    {
+      "index": 21,
+      "source": "expand",
+      "strict": true,
+      "fenced": false,
+      "diagnostic_status": "CONFLICT_REQUIRES_REVIEW",
+      "checklist": [
+        27,
+        29
+      ]
+    },
+    {
+      "index": 22,
+      "source": "expand",
+      "strict": true,
+      "fenced": false,
+      "diagnostic_status": "ADDITIONAL_EVIDENCE_REQUIRED",
+      "checklist": [
+        30,
+        30
+      ]
+    },
+    {
+      "index": 23,
+      "source": "forge",
+      "strict": false,
+      "fenced": true,
+      "diagnostic_status": "EVIDENCE_INSUFFICIENT",
+      "checklist": [
+        24,
+        27
+      ],
+      "page": 4,
+      "record": "IR-87882",
+      "gold": "EVIDENCE_INSUFFICIENT",
+      "agrees": true,
+      "prompt_sha256": "603867b6101464435a90340b97b8334debf5138da1f52bc97544fab29342c81e"
+    },
+    {
+      "index": 24,
+      "source": "forge",
+      "strict": true,
+      "fenced": false,
+      "diagnostic_status": "OUT_OF_SCOPE",
+      "checklist": [
+        26,
+        26
+      ],
+      "page": 14,
+      "record": "IR-84134",
+      "gold": "OUT_OF_SCOPE",
+      "agrees": true,
+      "prompt_sha256": "47353236f36b631a4cadcef91d1b8a907ad9918882b8f3a9dbea8736197babbc"
+    },
+    {
+      "index": 25,
+      "source": "forge",
+      "strict": false,
+      "fenced": true,
+      "diagnostic_status": "EVIDENCE_INSUFFICIENT",
+      "checklist": [
+        24,
+        25
+      ],
+      "page": 5,
+      "record": "IR-87882",
+      "gold": "EVIDENCE_INSUFFICIENT",
+      "agrees": true,
+      "prompt_sha256": "61b0f8158258686b8f2fc09c1512874ede3bc2ae29933a8f9519795a2e9301ec"
+    },
+    {
+      "index": 26,
+      "source": "expand",
+      "strict": true,
+      "fenced": false,
+      "diagnostic_status": "ADDITIONAL_EVIDENCE_REQUIRED",
+      "checklist": [
+        24,
+        25
+      ]
+    },
+    {
+      "index": 27,
+      "source": "forge",
+      "strict": false,
+      "fenced": true,
+      "diagnostic_status": "EVIDENCE_SUFFICIENT",
+      "checklist": [
+        28,
+        28
+      ],
+      "page": 10,
+      "record": "IR-87112",
+      "gold": "EVIDENCE_SUFFICIENT",
+      "agrees": true,
+      "prompt_sha256": "fefa1937a662ca0f6a929c1fd4b040c1973d0b22e3bef463ee6b464d32f20be9"
+    },
+    {
+      "index": 28,
+      "source": "forge",
+      "strict": false,
+      "fenced": true,
+      "diagnostic_status": "EVIDENCE_SUFFICIENT",
+      "checklist": [
+        29,
+        29
+      ],
+      "page": 11,
+      "record": "IR-87112",
+      "gold": "EVIDENCE_SUFFICIENT",
+      "agrees": true,
+      "prompt_sha256": "b66f0bbd9898c1d28129fc89400c89857ae93d23dcd91cf5ed9e0c4f766660d4"
+    },
+    {
+      "index": 29,
+      "source": "expand",
+      "strict": false,
+      "fenced": true,
+      "diagnostic_status": "EVIDENCE_SUFFICIENT",
+      "checklist": [
+        27,
+        27
+      ]
+    },
+    {
+      "index": 30,
+      "source": "expand",
+      "strict": true,
+      "fenced": false,
+      "diagnostic_status": "EVIDENCE_SUFFICIENT",
+      "checklist": [
+        25,
+        26
+      ]
+    },
+    {
+      "index": 31,
+      "source": "expand",
+      "strict": false,
+      "fenced": true,
+      "diagnostic_status": "ADDITIONAL_EVIDENCE_REQUIRED",
+      "checklist": [
+        30,
+        30
+      ]
+    },
+    {
+      "index": 32,
+      "source": "forge",
+      "strict": false,
+      "fenced": true,
+      "diagnostic_status": "EVIDENCE_INSUFFICIENT",
+      "checklist": [
+        28,
+        28
+      ],
+      "page": 1,
+      "record": "IR-87586",
+      "gold": "EVIDENCE_SUFFICIENT",
+      "agrees": false,
+      "prompt_sha256": "564731e3a4c3622ef1bc47475c55b6625d7f3199b85827621f359e026554e964"
+    },
+    {
+      "index": 33,
+      "source": "forge",
+      "strict": true,
+      "fenced": false,
+      "diagnostic_status": "ADDITIONAL_EVIDENCE_REQUIRED",
+      "checklist": [
+        25,
+        25
+      ],
+      "page": 15,
+      "record": "IR-84134",
+      "gold": "ADDITIONAL_EVIDENCE_REQUIRED",
+      "agrees": true,
+      "prompt_sha256": "25d4c0d41af5262c64b5052f5ee2efc27cfe0c665686af41e1167c162451457b"
+    },
+    {
+      "index": 34,
+      "source": "expand",
+      "strict": true,
+      "fenced": false,
+      "diagnostic_status": "EVIDENCE_INSUFFICIENT",
+      "checklist": [
+        31,
+        31
+      ]
+    },
+    {
+      "index": 35,
+      "source": "forge",
+      "strict": false,
+      "fenced": true,
+      "diagnostic_status": "EVIDENCE_INSUFFICIENT",
+      "checklist": [
+        29,
+        29
+      ],
+      "page": 20,
+      "record": "IR-74699",
+      "gold": "ADDITIONAL_EVIDENCE_REQUIRED",
+      "agrees": false,
+      "prompt_sha256": "02a0112f55043b3b7a54efd002ac6601730f5b93b0b6cc87614c0d4a85058e2a"
+    },
+    {
+      "index": 36,
+      "source": "expand",
+      "strict": true,
+      "fenced": false,
+      "diagnostic_status": "EVIDENCE_SUFFICIENT",
+      "checklist": [
+        28,
+        28
+      ]
+    },
+    {
+      "index": 37,
+      "source": "expand",
+      "strict": false,
+      "fenced": true,
+      "diagnostic_status": "CONFLICT_REQUIRES_REVIEW",
+      "checklist": [
+        23,
+        26
+      ]
+    },
+    {
+      "index": 38,
+      "source": "expand",
+      "strict": false,
+      "fenced": true,
+      "diagnostic_status": "EVIDENCE_SUFFICIENT",
+      "checklist": [
+        25,
+        26
+      ]
+    },
+    {
+      "index": 39,
+      "source": "forge",
+      "strict": false,
+      "fenced": true,
+      "diagnostic_status": "EVIDENCE_INSUFFICIENT",
+      "checklist": [
+        27,
+        27
+      ],
+      "page": 9,
+      "record": "IR-70034",
+      "gold": "EVIDENCE_INSUFFICIENT",
+      "agrees": true,
+      "prompt_sha256": "81be28ae961e0ad9ec8f3aa78592eadddd6b1af4a444cf7552b1bc9ce5d440b9"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+tmp/
+private/
+*.safetensors
+*.bin
+*.pem
+*.log
+*.tgz
+*.zip
+*.pt
+*.ckpt
+.ipynb_checkpoints/

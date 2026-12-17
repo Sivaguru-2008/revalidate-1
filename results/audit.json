@@ -1,0 +1,86 @@
+{
+  "local_sources": {
+    "count": 1200,
+    "families": 600,
+    "labels": {
+      "CONFLICT_REQUIRES_REVIEW": 240,
+      "EVIDENCE_SUFFICIENT": 240,
+      "EVIDENCE_INSUFFICIENT": 240,
+      "ADDITIONAL_EVIDENCE_REQUIRED": 240,
+      "OUT_OF_SCOPE": 240
+    },
+    "categories": {
+      "F": 240,
+      "H": 120,
+      "A": 120,
+      "C": 120,
+      "E": 120,
+      "B": 240,
+      "G": 120,
+      "D": 120
+    }
+  },
+  "forge": {
+    "count": 20,
+    "families": 10,
+    "labels": {
+      "EVIDENCE_SUFFICIENT": 4,
+      "CONFLICT_REQUIRES_REVIEW": 4,
+      "OUT_OF_SCOPE": 4,
+      "EVIDENCE_INSUFFICIENT": 4,
+      "ADDITIONAL_EVIDENCE_REQUIRED": 4
+    },
+    "categories": {
+      "A": 2,
+      "F": 4,
+      "B": 4,
+      "E": 2,
+      "D": 2,
+      "G": 2,
+      "H": 2,
+      "C": 2
+    }
+  },
+  "validation": {
+    "count": 100,
+    "families": 50,
+    "labels": {
+      "EVIDENCE_SUFFICIENT": 20,
+      "CONFLICT_REQUIRES_REVIEW": 20,
+      "OUT_OF_SCOPE": 20,
+      "ADDITIONAL_EVIDENCE_REQUIRED": 20,
+      "EVIDENCE_INSUFFICIENT": 20
+    },
+    "categories": {
+      "H": 10,
+      "D": 10,
+      "B": 20,
+      "F": 20,
+      "G": 10,
+      "E": 10,
+      "C": 10,
+      "A": 10
+    }
+  },
+  "test": {
+    "count": 200,
+    "families": 100,
+    "labels": {
+      "EVIDENCE_INSUFFICIENT": 40,
+      "CONFLICT_REQUIRES_REVIEW": 40,
+      "EVIDENCE_SUFFICIENT": 40,
+      "ADDITIONAL_EVIDENCE_REQUIRED": 40,
+      "OUT_OF_SCOPE": 40
+    },
+    "categories": {
+      "B": 40,
+      "E": 20,
+      "A": 20,
+      "F": 40,
+      "D": 20,
+      "C": 20,
+      "G": 20,
+      "H": 20
+    }
+  }
+}

@@ -1,0 +1,8 @@
+# Python 3.12. Install the PyTorch CUDA wheel separately for GPU use.
+torch==2.14.1
+transformers==5.27.1
+peft==0.22.0
+accelerate==1.16.0
+reportlab==5.0.1
+pypdf==6.16.2
+adaption==0.21.0

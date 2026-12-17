@@ -1,0 +1,24 @@
+{
+  "mode": "B3",
+  "split": "validation",
+  "hashes": {
+    "adaption/blueprint.txt": "964363cc359d1ec098270473acc773f1b9d61b1fe832c2070086f91758e5a8c8",
+    "benchmark/__init__.py": "4bf6af2da4bcfa2d25925b6b837a86b0b0c5b6373ebc103d78c01ceb20eeafb3",
+    "benchmark/baseline.py": "2296119a9ac5549176124b48f12cafb87d58b31753b62c30f11929c1dc68a5fa",
+    "benchmark/evaluate.py": "d77082c869d941d584fc6d4431f12464e60a1a0c7aafa4e8f67e08d779a395e7",
+    "benchmark/metrics.py": "6fd23bdb6d427ecdebcb5ba8985026a14b64a3546454d63ec0d3b4b114d2bf27",
+    "data/test.jsonl": "f9280cb3e8950be08bd4f31250e8d8f82ad94f77c698c105154eab49d5754f70",
+    "data/train.jsonl": "b482945b29fad4c9d91aa10b20668f07e748949c41f0d984aa026c9806349146",
+    "data/validation.jsonl": "ce6a745e2d18a6d92f1a9a1411c7d111ccb01e08895f71773abd16fd99b0636e",
+    "dataset/__init__.py": "b5ef16678f2e6a89ec3b9f0b9cf6367a6bf5e4fb894cf826ade7a0edd9d4ad3a",
+    "dataset/counterfactuals.py": "447abd72528c852784a963ae8d79d83a38f11de22c5e39722cf405359c685193",
+    "dataset/generator.py": "439a5e2f61d8ad0c260df55c2df5ffb93bca49f064a7e896bf4e7423846d0fd0",
+    "dataset/inspect_train.py": "14c754c77b3a1c69fd0912d2e0405e55e0aed5c66221a98ce332074ab16a4a35",
+    "dataset/oracle.py": "726d97a4d38d24a1e9accbb2ed52f255d0b5c13a0cd73c8fad1b4f17e6b66d5a",
+    "dataset/packets.py": "5331dc8c8467eb7c7ca2085a8b9db0f23bd7bb84e776e8fbbc894cb659dd0d72",
+    "dataset/validate.py": "bf52e9914ce3975d63a7b72dbd0d1fc4095202058337208df254f6b8f3a6d808"
+  },
+  "batch": 16,
+  "model": "Qwen/Qwen3.5-0.8B",
+  "revision": "2fc06364715b967f1860aea9cf38778875588b17"
+}

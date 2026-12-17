@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-17",
+  "time_zone": "Asia/Kolkata",
+  "initial_credits": 1250,
+  "data_budget": 250,
+  "operations": [
+    {
+      "at": "13:45",
+      "operation": "Invent",
+      "dataset_id": "e3ccf2f2-938a-4bda-8a9c-a0001b53fc51",
+      "quote": 4,
+      "after_balance": 1246,
+      "rows": 32,
+      "status": "success",
+      "output": "construction_qa_revalidation.jsonl"
+    },
+    {
+      "at": "13:48",
+      "operation": "Forge",
+      "dataset_id": "cdc4beaa-e744-444f-a24a-da324ce4ed47",
+      "file": "forge.pdf",
+      "split": "per_page",
+      "rows": 20,
+      "quote": 20,
+      "after_balance": 1226,
+      "status": "preprocessing complete"
+    },
+    {
+      "at": "13:54",
+      "operation": "Adaptive Data and Expand",
+      "dataset_id": "cdc4beaa-e744-444f-a24a-da324ce4ed47",
+      "raw_quality": 4,
+      "scale": 10,
+      "raw_percentile": 1.6,
+      "prompt": "key_value",
+      "generate_completion": true,
+      "blueprint": [
+        "blueprint.txt",
+        "schema.txt"
+      ],
+      "checklist": true,
+      "web_grounding": false,
+      "deduplication": false,
+      "adapt": 20,
+      "similar_rows": 20,
+      "related": 0,
+      "other": 0,
+      "quote": 2,
+      "estimate_minutes": 11,
+      "status": "success",
+      "adapted_id": "5a3acc2d-d667-4f37-a62d-7ea606eeedeb",
+      "observed_by": "14:29",
+      "rows_exported": 40,
+      "quality_after": 9.4,
+      "audit": "forge_audit.json"
+    },
+    {
+      "at": "14:05",
+      "operation": "Visualize",
+      "dataset_id": "a0bcc24d-48d5-4329-a787-0ea447e10482",
+      "thread": "3c247e85-87bc-4742-98f8-86d4c82a7d19",
+      "status": "two charts downloaded",
+      "quote": null,
+      "balance_at_1425": 1224
+    },
+    {
+      "at": "14:29",
+      "operation": "Adaptive Data",
+      "dataset_id": "a9b12dbf-287e-4ba6-a875-c9ec008aefd4",
+      "input": "data/sft.jsonl",
+      "rows": 1430,
+      "raw_quality": 8,
+      "scale": 10,
+      "raw_percentile": 16.7,
+      "quote": 15,
+      "estimate_minutes": 28,
+      "checklist": true,
+      "web_grounding": false,
+      "deduplication": false,
+      "blueprint": [
+        "blueprint.txt",
+        "schema.txt"
+      ],
+      "length": "concise",
+      "status": "running"
+    }
+  ]
+}

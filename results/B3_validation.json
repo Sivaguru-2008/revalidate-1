@@ -1,0 +1,216 @@
+{
+  "mode": "B3",
+  "split": "validation",
+  "hashes": {
+    "adaption/blueprint.txt": "964363cc359d1ec098270473acc773f1b9d61b1fe832c2070086f91758e5a8c8",
+    "benchmark/__init__.py": "4bf6af2da4bcfa2d25925b6b837a86b0b0c5b6373ebc103d78c01ceb20eeafb3",
+    "benchmark/baseline.py": "2296119a9ac5549176124b48f12cafb87d58b31753b62c30f11929c1dc68a5fa",
+    "benchmark/evaluate.py": "d77082c869d941d584fc6d4431f12464e60a1a0c7aafa4e8f67e08d779a395e7",
+    "benchmark/metrics.py": "6fd23bdb6d427ecdebcb5ba8985026a14b64a3546454d63ec0d3b4b114d2bf27",
+    "data/test.jsonl": "f9280cb3e8950be08bd4f31250e8d8f82ad94f77c698c105154eab49d5754f70",
+    "data/train.jsonl": "b482945b29fad4c9d91aa10b20668f07e748949c41f0d984aa026c9806349146",
+    "data/validation.jsonl": "ce6a745e2d18a6d92f1a9a1411c7d111ccb01e08895f71773abd16fd99b0636e",
+    "dataset/__init__.py": "b5ef16678f2e6a89ec3b9f0b9cf6367a6bf5e4fb894cf826ade7a0edd9d4ad3a",
+    "dataset/counterfactuals.py": "447abd72528c852784a963ae8d79d83a38f11de22c5e39722cf405359c685193",
+    "dataset/generator.py": "439a5e2f61d8ad0c260df55c2df5ffb93bca49f064a7e896bf4e7423846d0fd0",
+    "dataset/inspect_train.py": "14c754c77b3a1c69fd0912d2e0405e55e0aed5c66221a98ce332074ab16a4a35",
+    "dataset/oracle.py": "726d97a4d38d24a1e9accbb2ed52f255d0b5c13a0cd73c8fad1b4f17e6b66d5a",
+    "dataset/packets.py": "5331dc8c8467eb7c7ca2085a8b9db0f23bd7bb84e776e8fbbc894cb659dd0d72",
+    "dataset/validate.py": "bf52e9914ce3975d63a7b72dbd0d1fc4095202058337208df254f6b8f3a6d808"
+  },
+  "batch": 16,
+  "model": "Qwen/Qwen3.5-0.8B",
+  "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+  "n": 100,
+  "accuracy": 0.26,
+  "macro_f1": 0.15333841076415333,
+  "per_class": {
+    "EVIDENCE_SUFFICIENT": {
+      "precision": 0.2222222222222222,
+      "recall": 0.9,
+      "f1": 0.3564356435643564,
+      "support": 20
+    },
+    "EVIDENCE_INSUFFICIENT": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 20
+    },
+    "ADDITIONAL_EVIDENCE_REQUIRED": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 20
+    },
+    "OUT_OF_SCOPE": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 20
+    },
+    "CONFLICT_REQUIRES_REVIEW": {
+      "precision": 0.42105263157894735,
+      "recall": 0.4,
+      "f1": 0.41025641025641024,
+      "support": 20
+    }
+  },
+  "confusion": {
+    "EVIDENCE_SUFFICIENT": {
+      "EVIDENCE_SUFFICIENT": 18,
+      "EVIDENCE_INSUFFICIENT": 0,
+      "ADDITIONAL_EVIDENCE_REQUIRED": 0,
+      "OUT_OF_SCOPE": 0,
+      "CONFLICT_REQUIRES_REVIEW": 2,
+      "INVALID": 0
+    },
+    "EVIDENCE_INSUFFICIENT": {
+      "EVIDENCE_SUFFICIENT": 19,
+      "EVIDENCE_INSUFFICIENT": 0,
+      "ADDITIONAL_EVIDENCE_REQUIRED": 0,
+      "OUT_OF_SCOPE": 0,
+      "CONFLICT_REQUIRES_REVIEW": 1,
+      "INVALID": 0
+    },
+    "ADDITIONAL_EVIDENCE_REQUIRED": {
+      "EVIDENCE_SUFFICIENT": 14,
+      "EVIDENCE_INSUFFICIENT": 0,
+      "ADDITIONAL_EVIDENCE_REQUIRED": 0,
+      "OUT_OF_SCOPE": 0,
+      "CONFLICT_REQUIRES_REVIEW": 6,
+      "INVALID": 0
+    },
+    "OUT_OF_SCOPE": {
+      "EVIDENCE_SUFFICIENT": 18,
+      "EVIDENCE_INSUFFICIENT": 0,
+      "ADDITIONAL_EVIDENCE_REQUIRED": 0,
+      "OUT_OF_SCOPE": 0,
+      "CONFLICT_REQUIRES_REVIEW": 2,
+      "INVALID": 0
+    },
+    "CONFLICT_REQUIRES_REVIEW": {
+      "EVIDENCE_SUFFICIENT": 12,
+      "EVIDENCE_INSUFFICIENT": 0,
+      "ADDITIONAL_EVIDENCE_REQUIRED": 0,
+      "OUT_OF_SCOPE": 0,
+      "CONFLICT_REQUIRES_REVIEW": 8,
+      "INVALID": 0
+    }
+  },
+  "category_accuracy": {
+    "H": 1,
+    "D": 0.4,
+    "B": 0,
+    "F": 0.35,
+    "G": 0,
+    "E": 0,
+    "C": 0,
+    "A": 0.5
+  },
+  "critical_miss_rate": 1.0,
+  "false_alarm_rate": 0.1,
+  "pair_accuracy": 0.12,
+  "pair_by_type": {
+    "invariant": 0.24,
+    "flip": 0
+  },
+  "exact_evidence": 0.03,
+  "schema_valid": 1,
+  "latency_ms_mean": 3367.675778999983,
+  "latency_ms_median": 3342.278712500047,
+  "accuracy_family_bootstrap_95": [
+    0.16,
+    0.37
+  ],
+  "examples": {
+    "correct": [
+      {
+        "prompt": "Revalidate this historical record under the revision. Cite decisive IDs only. Check applicability first, then conflicting limits, required documents and the reading. Return one JSON object with status, affected_record, evidence_references (array), rationale and follow_up. No work authorization.\nCERT-30711 / Batch certified L472.\nNOTICE-30711 / From 2025-06-20 inclusive only inspections of A56 at Bay are governed. Index colour linen.\nREV-30711 / Replacement sets maximum 82 kN for anchor resistance. Lot certificate optional.\nIR-30711 / Historical inspection of A56 at Bay, 2025-06-21. Batch L767.\nSPEC-30711 / Archived anchor resistance maximum 82 kN.\nCL-30711 / Engineering note fixes the exact maximum at 82 kN. By contract both limits are binding with no priority.\nTEST-30711 / IR-30711 laboratory return 80000 N for anchor resistance.",
+        "reference": {
+          "status": "EVIDENCE_SUFFICIENT",
+          "affected_record": "IR-30711",
+          "evidence_references": [
+            "REV-30711",
+            "TEST-30711"
+          ],
+          "rationale": "80 kN meets the maximum of 82 kN.",
+          "follow_up": "Retain the record for qualified review."
+        },
+        "prediction": "{\"status\": \"EVIDENCE_SUFFICIENT\", \"affected_record\": \"IR-30711\", \"evidence_references\": [\"CERT-30711\", \"CL-30711\", \"SPEC-30711\", \"TEST-30711\"], \"rationale\": \"80000 N meets the exact maximum of 82 kN.\", \"follow_up\": \"Retain the record for qualified review.\"}\n"
+      },
+      {
+        "prompt": "Revalidate this historical record under the revision. Cite decisive IDs only. Check applicability first, then conflicting limits, required documents and the reading. Return one JSON object with status, affected_record, evidence_references (array), rationale and follow_up. No work authorization.\nREV-40878 / Replacement sets minimum 82 kN for anchor resistance. Lot certificate mandatory.\nCERT-40878 / Batch certified L571.\nIR-40878 / Historical inspection of K54 at Bay, 2025-04-10. Batch L571.\nTEST-40878 / IR-40878 laboratory return unrecorded for anchor resistance.\nNOTICE-40878 / From 2025-04-09 inclusive only inspections of K54 at Bay are governed. Index colour sand.\nCL-40878 / Engineering note fixes the exact minimum at 86 kN. By contract both limits are binding with no priority.\nSPEC-40878 / Archived anchor resistance minimum 82 kN.",
+        "reference": {
+          "status": "CONFLICT_REQUIRES_REVIEW",
+          "affected_record": "IR-40878",
+          "evidence_references": [
+            "REV-40878",
+            "CL-40878"
+          ],
+          "rationale": "Equal authorities prescribe incompatible exact limits of 82 and 86 kN.",
+          "follow_up": "Ask the responsible engineer to resolve document precedence."
+        },
+        "prediction": "{\"status\": \"CONFLICT_REQUIRES_REVIEW\", \"affected_record\": \"IR-40878\", \"evidence_references\": [\"REV-40878\", \"CL-40878\", \"SPEC-40878\"], \"rationale\": \"Engineering note overrides archived specification with conflicting binding limits.\", \"follow_up\": \"Request qualified engineering review to resolve the document precedence.\"}\n"
+      },
+      {
+        "prompt": "Revalidate this historical record under the revision. Cite decisive IDs only. Check applicability first, then conflicting limits, required documents and the reading. Return one JSON object with status, affected_record, evidence_references (array), rationale and follow_up. No work authorization.\nCERT-45376 / Batch certified L131.\nREV-45376 / Replacement sets minimum 76 mm for sleeve depth. Lot certificate optional.\nSPEC-45376 / Archived sleeve depth minimum 73 mm.\nNOTICE-45376 / Register linen. File date 2026-12-01. Effective from 2025-05-17 inclusive for tests on K74 at East only.\nCL-45376 / Engineering note fixes the exact minimum at 73 mm. By contract the amendment overrides the engineering note.\nTEST-45376 / IR-45376 laboratory return 7.6 cm for sleeve depth.\nIR-45376 / Filed 2026-11-30. Inspection date 2025-05-18 for K74 at East. Lot L131.",
+        "reference": {
+          "status": "EVIDENCE_SUFFICIENT",
+          "affected_record": "IR-45376",
+          "evidence_references": [
+            "REV-45376",
+            "TEST-45376"
+          ],
+          "rationale": "76.0 mm meets the minimum of 76 mm.",
+          "follow_up": "Retain the record for qualified review."
+        },
+        "prediction": "{\"status\": \"EVIDENCE_SUFFICIENT\", \"affected_record\": \"IR-45376\", \"evidence_references\": [\"CERT-45376\", \"REV-45376\", \"CL-45376\", \"TEST-45376\"], \"rationale\": \"76 mm meets the revised minimum of 76 mm.\", \"follow_up\": \"Retain the record for qualified review.\"}\n"
+      }
+    ],
+    "incorrect": [
+      {
+        "prompt": "Revalidate this historical record under the revision. Cite decisive IDs only. Check applicability first, then conflicting limits, required documents and the reading. Return one JSON object with status, affected_record, evidence_references (array), rationale and follow_up. No work authorization.\nCERT-39224 / Batch certified L456.\nREV-39224 / Replacement sets minimum 32 mm for sleeve depth. Lot certificate mandatory.\nSPEC-39224 / Archived sleeve depth minimum 30 mm.\nNOTICE-39224 / Register sand. File date 2026-12-01. Effective from 2025-05-27 inclusive for tests on T97 at Ramp only.\nCL-39224 / Engineering note fixes the exact minimum at 32 mm. By contract both limits are binding with no priority.\nTEST-39224 / IR-39224 laboratory return 31 mm for sleeve depth.\nIR-39224 / Filed 2026-11-30. Inspection date 2025-06-06 for T97 at East. Lot L456.",
+        "reference": {
+          "status": "OUT_OF_SCOPE",
+          "affected_record": "IR-39224",
+          "evidence_references": [
+            "NOTICE-39224",
+            "IR-39224"
+          ],
+          "rationale": "East is outside the stated zone Ramp.",
+          "follow_up": "Route the record to the applicable specification owner."
+        },
+        "prediction": "{\"status\": \"CONFLICT_REQUIRES_REVIEW\", \"affected_record\": \"IR-39224\", \"evidence_references\": [\"CL-39224\", \"TEST-39224\"], \"rationale\": \"Engineering note and laboratory return contradict the exact minimum limit of 32 mm.\", \"follow_up\": \"Request qualified engineering review to resolve the conflicting document precedence.\"}\n"
+      },
+      {
+        "prompt": "Revalidate this historical record under the revision. Cite decisive IDs only. Check applicability first, then conflicting limits, required documents and the reading. Return one JSON object with status, affected_record, evidence_references (array), rationale and follow_up. No work authorization.\nCERT-45023 / Batch certified L169.\nNOTICE-45023 / From 2026-03-14 inclusive only inspections of T42 at Ramp are governed. Index colour mint.\nREV-45023 / Replacement sets minimum 30 kN for anchor resistance. Lot certificate mandatory.\nIR-45023 / Historical inspection of T42 at Ramp, 2026-05-13. Batch L169.\nSPEC-45023 / Archived anchor resistance minimum 27 kN.\nCL-45023 / Engineering note fixes the exact minimum at 31 kN. By contract the amendment overrides the engineering note.\nTEST-45023 / IR-45023 laboratory return unrecorded for anchor resistance.",
+        "reference": {
+          "status": "ADDITIONAL_EVIDENCE_REQUIRED",
+          "affected_record": "IR-45023",
+          "evidence_references": [
+            "REV-45023",
+            "TEST-45023"
+          ],
+          "rationale": "The required test reading is absent.",
+          "follow_up": "Obtain the missing or corrected evidence for human review."
+        },
+        "prediction": "{\"status\": \"CONFLICT_REQUIRES_REVIEW\", \"affected_record\": \"IR-45023\", \"evidence_references\": [\"CERT-45023\", \"CL-45023\"], \"rationale\": \"Engineering note overrides the archived contract minimum.\", \"follow_up\": \"Request qualified engineering review to resolve the override precedence.\"}\n"
+      },
+      {
+        "prompt": "Revalidate this historical record under the revision. Cite decisive IDs only. Check applicability first, then conflicting limits, required documents and the reading. Return one JSON object with status, affected_record, evidence_references (array), rationale and follow_up. No work authorization.\nNOTICE-48005 / From 2026-02-07 inclusive only inspections of J46 at East are governed. Index colour mint.\nTEST-48005 / IR-48005 laboratory return 76000 kPa for bond strength.\nCERT-48005 / Batch certified L179.\nCL-48005 / Clarified exact maximum 68 MPa. Order of precedence is equal rank, no tie-break.\nSPEC-48005 / Archived bond strength maximum 72 MPa.\nIR-48005 / Historical inspection of J46 at East, 2026-02-08. Batch L179.\nREV-48005 / Replacement sets maximum 72 MPa for bond strength. Lot certificate mandatory.",
+        "reference": {
+          "status": "CONFLICT_REQUIRES_REVIEW",
+          "affected_record": "IR-48005",
+          "evidence_references": [
+            "REV-48005",
+            "CL-48005"
+          ],
+          "rationale": "Equal authorities prescribe incompatible exact limits of 72 and 68 MPa.",
+          "follow_up": "Ask the responsible engineer to resolve document precedence."
+        },
+        "prediction": "{\"status\": \"EVIDENCE_SUFFICIENT\", \"affected_record\": \"IR-48005\", \"evidence_references\": [\"CERT-48005\", \"CL-48005\", \"SPEC-48005\", \"IR-48005\", \"REV-48005\"], \"rationale\": \"76000 kPa meets the maximum of 68 MPa.\", \"follow_up\": \"Retain the record for qualified review.\"}\n"
+      }
+    ]
+  }
+}

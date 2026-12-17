@@ -1,0 +1,217 @@
+{
+  "mode": "B3",
+  "split": "test",
+  "hashes": {
+    "adaption/blueprint.txt": "964363cc359d1ec098270473acc773f1b9d61b1fe832c2070086f91758e5a8c8",
+    "benchmark/__init__.py": "4bf6af2da4bcfa2d25925b6b837a86b0b0c5b6373ebc103d78c01ceb20eeafb3",
+    "benchmark/baseline.py": "2296119a9ac5549176124b48f12cafb87d58b31753b62c30f11929c1dc68a5fa",
+    "benchmark/evaluate.py": "d77082c869d941d584fc6d4431f12464e60a1a0c7aafa4e8f67e08d779a395e7",
+    "benchmark/metrics.py": "6fd23bdb6d427ecdebcb5ba8985026a14b64a3546454d63ec0d3b4b114d2bf27",
+    "data/test.jsonl": "f9280cb3e8950be08bd4f31250e8d8f82ad94f77c698c105154eab49d5754f70",
+    "data/train.jsonl": "b482945b29fad4c9d91aa10b20668f07e748949c41f0d984aa026c9806349146",
+    "data/validation.jsonl": "ce6a745e2d18a6d92f1a9a1411c7d111ccb01e08895f71773abd16fd99b0636e",
+    "dataset/__init__.py": "b5ef16678f2e6a89ec3b9f0b9cf6367a6bf5e4fb894cf826ade7a0edd9d4ad3a",
+    "dataset/counterfactuals.py": "447abd72528c852784a963ae8d79d83a38f11de22c5e39722cf405359c685193",
+    "dataset/generator.py": "439a5e2f61d8ad0c260df55c2df5ffb93bca49f064a7e896bf4e7423846d0fd0",
+    "dataset/inspect_train.py": "14c754c77b3a1c69fd0912d2e0405e55e0aed5c66221a98ce332074ab16a4a35",
+    "dataset/oracle.py": "726d97a4d38d24a1e9accbb2ed52f255d0b5c13a0cd73c8fad1b4f17e6b66d5a",
+    "dataset/packets.py": "5331dc8c8467eb7c7ca2085a8b9db0f23bd7bb84e776e8fbbc894cb659dd0d72",
+    "dataset/validate.py": "bf52e9914ce3975d63a7b72dbd0d1fc4095202058337208df254f6b8f3a6d808"
+  },
+  "batch": 16,
+  "model": "Qwen/Qwen3.5-0.8B",
+  "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+  "n": 200,
+  "accuracy": 0.235,
+  "macro_f1": 0.11749552772808587,
+  "per_class": {
+    "EVIDENCE_SUFFICIENT": {
+      "precision": 0.22857142857142856,
+      "recall": 1.0,
+      "f1": 0.37209302325581395,
+      "support": 40
+    },
+    "EVIDENCE_INSUFFICIENT": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 40
+    },
+    "ADDITIONAL_EVIDENCE_REQUIRED": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 40
+    },
+    "OUT_OF_SCOPE": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 40
+    },
+    "CONFLICT_REQUIRES_REVIEW": {
+      "precision": 0.28,
+      "recall": 0.175,
+      "f1": 0.2153846153846154,
+      "support": 40
+    }
+  },
+  "confusion": {
+    "EVIDENCE_SUFFICIENT": {
+      "EVIDENCE_SUFFICIENT": 40,
+      "EVIDENCE_INSUFFICIENT": 0,
+      "ADDITIONAL_EVIDENCE_REQUIRED": 0,
+      "OUT_OF_SCOPE": 0,
+      "CONFLICT_REQUIRES_REVIEW": 0,
+      "INVALID": 0
+    },
+    "EVIDENCE_INSUFFICIENT": {
+      "EVIDENCE_SUFFICIENT": 37,
+      "EVIDENCE_INSUFFICIENT": 0,
+      "ADDITIONAL_EVIDENCE_REQUIRED": 0,
+      "OUT_OF_SCOPE": 0,
+      "CONFLICT_REQUIRES_REVIEW": 3,
+      "INVALID": 0
+    },
+    "ADDITIONAL_EVIDENCE_REQUIRED": {
+      "EVIDENCE_SUFFICIENT": 29,
+      "EVIDENCE_INSUFFICIENT": 0,
+      "ADDITIONAL_EVIDENCE_REQUIRED": 0,
+      "OUT_OF_SCOPE": 0,
+      "CONFLICT_REQUIRES_REVIEW": 11,
+      "INVALID": 0
+    },
+    "OUT_OF_SCOPE": {
+      "EVIDENCE_SUFFICIENT": 36,
+      "EVIDENCE_INSUFFICIENT": 0,
+      "ADDITIONAL_EVIDENCE_REQUIRED": 0,
+      "OUT_OF_SCOPE": 0,
+      "CONFLICT_REQUIRES_REVIEW": 4,
+      "INVALID": 0
+    },
+    "CONFLICT_REQUIRES_REVIEW": {
+      "EVIDENCE_SUFFICIENT": 33,
+      "EVIDENCE_INSUFFICIENT": 0,
+      "ADDITIONAL_EVIDENCE_REQUIRED": 0,
+      "OUT_OF_SCOPE": 0,
+      "CONFLICT_REQUIRES_REVIEW": 7,
+      "INVALID": 0
+    }
+  },
+  "category_accuracy": {
+    "B": 0,
+    "E": 0,
+    "A": 0.5,
+    "F": 0.4,
+    "D": 0.05,
+    "C": 0,
+    "G": 0,
+    "H": 1
+  },
+  "critical_miss_rate": 1.0,
+  "false_alarm_rate": 0.05,
+  "pair_accuracy": 0.13,
+  "pair_by_type": {
+    "flip": 0,
+    "invariant": 0.26
+  },
+  "exact_evidence": 0.015,
+  "schema_valid": 1,
+  "latency_ms_mean": 2679.8027960000127,
+  "latency_ms_median": 2565.8996375000243,
+  "accuracy_family_bootstrap_95": [
+    0.165,
+    0.31
+  ],
+  "examples": {
+    "incorrect": [
+      {
+        "prompt": "Revalidate this historical record under the revision. Cite decisive IDs only. Check applicability first, then conflicting limits, required documents and the reading. Return one JSON object with status, affected_record, evidence_references (array), rationale and follow_up. No work authorization.\nREV-58812   Amendment fixes the embedment minimum at 83 mm. Certificate for the same lot is mandatory.\nNOTICE-58812   Limit this amendment to inspections on or after 2026-01-29 for R10 within Pier. Binder sand.\nCERT-58812   Material trace gives L613 as the certified lot.\nTEST-58812   Lab entry for IR-58812 lists embedment as 79 mm.\nCL-58812   Engineering sets the exact minimum at 86 mm. In case of disagreement, revision controls.\nSPEC-58812   Before amendment, the embedment had a minimum of 78 mm.\nIR-58812   On 2026-01-29 an inspector surveyed R10 within Pier using lot L613.",
+        "reference": {
+          "status": "EVIDENCE_INSUFFICIENT",
+          "affected_record": "IR-58812",
+          "evidence_references": [
+            "REV-58812",
+            "TEST-58812",
+            "CERT-58812"
+          ],
+          "rationale": "79 mm fails the minimum of 83 mm.",
+          "follow_up": "Request qualified engineering review of the deviation."
+        },
+        "prediction": "{\"status\": \"EVIDENCE_SUFFICIENT\", \"affected_record\": \"IR-58812\", \"evidence_references\": [\"REV-58812\", \"CL-58812\", \"SPEC-58812\"], \"rationale\": \"79 mm meets the engineering set minimum of 86 mm.\", \"follow_up\": \"Retain the record for qualified review.\"}\n"
+      },
+      {
+        "prompt": "Revalidate this historical record under the revision. Cite decisive IDs only. Check applicability first, then conflicting limits, required documents and the reading. Return one JSON object with status, affected_record, evidence_references (array), rationale and follow_up. No work authorization.\nCERT-52072   Material trace gives L511 as the certified lot.\nNOTICE-52072   Limit this amendment to inspections on or after 2025-09-07 for V73 within Pier. Binder mint.\nREV-52072   Amendment fixes the seat travel maximum at 78 mm. Certificate for the same lot is optional.\nIR-52072   On 2025-09-17 an inspector surveyed V73 within Pier using lot L511.\nSPEC-52072   Before amendment, the seat travel had a maximum of 78 mm.\nCL-52072 / Engineering note fixes the exact maximum at 78 mm. By contract the amendment overrides the engineering note.\nTEST-52072   Lab entry for IR-52072 lists seat travel as 79 mm.",
+        "reference": {
+          "status": "EVIDENCE_INSUFFICIENT",
+          "affected_record": "IR-52072",
+          "evidence_references": [
+            "REV-52072",
+            "TEST-52072"
+          ],
+          "rationale": "79 mm fails the maximum of 78 mm.",
+          "follow_up": "Request qualified engineering review of the deviation."
+        },
+        "prediction": "{\"status\": \"EVIDENCE_SUFFICIENT\", \"affected_record\": \"IR-52072\", \"evidence_references\": [\"CERT-52072\", \"NOTICE-52072\", \"REV-52072\", \"CL-52072\", \"SPEC-52072\", \"TEST-52072\"], \"rationale\": \"All documents confirm the seat travel maximum of 78 mm and the certified lot L511.\", \"follow_up\": \"Retain the record for qualified review.\"}\n"
+      },
+      {
+        "prompt": "Revalidate this historical record under the revision. Cite decisive IDs only. Check applicability first, then conflicting limits, required documents and the reading. Return one JSON object with status, affected_record, evidence_references (array), rationale and follow_up. No work authorization.\nCERT-66412   Material trace gives L624 as the certified lot.\nREV-66412   Amendment fixes the embedment maximum at 83 mm. Certificate for the same lot is optional.\nSPEC-66412   Before amendment, the embedment had a maximum of 87 mm.\nNOTICE-66412   Limit this amendment to inspections on or after 2025-11-09 for R35 within East. Binder linen.\nCL-66412 / Engineering note fixes the exact maximum at 86 mm. By contract the amendment overrides the engineering note.\nTEST-66412   Lab entry for IR-66412 lists embedment as 87 mm.\nIR-66412   On 2025-11-19 an inspector surveyed R35 within East using lot L624.",
+        "reference": {
+          "status": "EVIDENCE_INSUFFICIENT",
+          "affected_record": "IR-66412",
+          "evidence_references": [
+            "REV-66412",
+            "TEST-66412"
+          ],
+          "rationale": "87 mm fails the maximum of 83 mm.",
+          "follow_up": "Request qualified engineering review of the deviation."
+        },
+        "prediction": "{\"status\": \"CONFLICT_REQUIRES_REVIEW\", \"affected_record\": \"IR-66412\", \"evidence_references\": [\"REV-66412\", \"CL-66412\", \"SPEC-66412\", \"TEST-66412\"], \"rationale\": \"Engineering note and contract override conflicting exact limits of 86 and 87 mm.\", \"follow_up\": \"Request qualified engineering review to resolve document precedence.\"}\n"
+      }
+    ],
+    "correct": [
+      {
+        "prompt": "Revalidate this historical record under the revision. Cite decisive IDs only. Check applicability first, then conflicting limits, required documents and the reading. Return one JSON object with status, affected_record, evidence_references (array), rationale and follow_up. No work authorization.\nNOTICE-68461   Archive date 2026-10-21, folder linen. For inspections of T12 within East only, effective 2026-04-17 inclusive.\nTEST-68461   Withdrawn transcription, 50 MPa. Sole valid contact stress result for IR-68461 is 60 MPa.\nCERT-68461   Material trace gives L738 as the certified lot.\nCL-68461   Engineering sets the exact maximum at 60 MPa. In case of disagreement, equal rank, no tie-break.\nSPEC-68461   Before amendment, the contact stress had a maximum of 60 MPa.\nIR-68461   Copied on 2026-10-20 from a site check dated 2026-04-18. Item T12 within East. Lot L738.\nREV-68461   Amendment fixes the contact stress maximum at 60 MPa. Certificate for the same lot is optional.",
+        "reference": {
+          "status": "EVIDENCE_SUFFICIENT",
+          "affected_record": "IR-68461",
+          "evidence_references": [
+            "REV-68461",
+            "TEST-68461"
+          ],
+          "rationale": "60 MPa meets the maximum of 60 MPa.",
+          "follow_up": "Retain the record for qualified review."
+        },
+        "prediction": "{\"status\": \"EVIDENCE_SUFFICIENT\", \"affected_record\": \"IR-68461\", \"evidence_references\": [\"NOTICE-68461\", \"TEST-68461\", \"CL-68461\", \"SPEC-68461\", \"IR-68461\", \"REV-68461\"], \"rationale\": \"All documents confirm the maximum stress of 60 MPa and the valid contact stress of 50 MPa.\", \"follow_up\": \"Retain the record for qualified review.\"}\n"
+      },
+      {
+        "prompt": "Revalidate this historical record under the revision. Cite decisive IDs only. Check applicability first, then conflicting limits, required documents and the reading. Return one JSON object with status, affected_record, evidence_references (array), rationale and follow_up. No work authorization.\nREV-68428   Amendment fixes the proof load minimum at 84 kN. Certificate for the same lot is optional.\nNOTICE-68428   Limit this amendment to inspections on or after 2025-08-12 for R42 within Bay. Binder sand.\nCERT-68428   Material trace gives L528 as the certified lot.\nTEST-68428   Lab entry for IR-68428 lists proof load as 84000 N.\nCL-68428   Engineering sets the exact minimum at 88 kN. In case of disagreement, revision controls.\nSPEC-68428   Before amendment, the proof load had a minimum of 79 kN.\nIR-68428   On 2025-08-12 an inspector surveyed R42 within Bay using lot L666.",
+        "reference": {
+          "status": "EVIDENCE_SUFFICIENT",
+          "affected_record": "IR-68428",
+          "evidence_references": [
+            "REV-68428",
+            "TEST-68428"
+          ],
+          "rationale": "84 kN meets the minimum of 84 kN.",
+          "follow_up": "Retain the record for qualified review."
+        },
+        "prediction": "{\"status\": \"EVIDENCE_SUFFICIENT\", \"affected_record\": \"IR-68428\", \"evidence_references\": [\"REV-68428\", \"CL-68428\", \"TEST-68428\", \"CERT-68428\"], \"rationale\": \"84 kN meets the engineering minimum of 88 kN.\", \"follow_up\": \"Retain the record for qualified review.\"}\n"
+      },
+      {
+        "prompt": "Revalidate this historical record under the revision. Cite decisive IDs only. Check applicability first, then conflicting limits, required documents and the reading. Return one JSON object with status, affected_record, evidence_references (array), rationale and follow_up. No work authorization.\nCL-58310   Engineering sets the exact minimum at 44 kN. In case of disagreement, revision controls.\nTEST-58310   Withdrawn transcription, 50 kN. Sole valid proof load result for IR-58310 is 42 kN.\nNOTICE-58310   Archive date 2026-10-21, folder sand. For inspections of J35 within West only, effective 2025-03-16 inclusive.\nIR-58310   Copied on 2026-10-20 from a site check dated 2025-03-26. Item J35 within West. Lot L537.\nCERT-58310   Material trace gives L228 as the certified lot.\nSPEC-58310   Before amendment, the proof load had a minimum of 36 kN.\nREV-58310   Amendment fixes the proof load minimum at 42 kN. Certificate for the same lot is optional.",
+        "reference": {
+          "status": "EVIDENCE_SUFFICIENT",
+          "affected_record": "IR-58310",
+          "evidence_references": [
+            "REV-58310",
+            "TEST-58310"
+          ],
+          "rationale": "42 kN meets the minimum of 42 kN.",
+          "follow_up": "Retain the record for qualified review."
+        },
+        "prediction": "{\"status\": \"EVIDENCE_SUFFICIENT\", \"affected_record\": \"IR-58310\", \"evidence_references\": [\"CL-58310\", \"TEST-58310\", \"NOTICE-58310\", \"IR-58310\", \"CERT-58310\", \"SPEC-58310\", \"REV-58310\"], \"rationale\": \"42 kN meets the minimum of 44 kN.\", \"follow_up\": \"Retain the record for qualified review.\"}\n"
+      }
+    ]
+  }
+}
